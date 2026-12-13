@@ -85,3 +85,4 @@ Images: `images/thumbs/*.png` are small renders of the full-size diagrams in
 `images/*.svg` (those originals embed base64 rasters and are ~2.5 MB combined,
 far too heavy to load for a 48px card).
 
+
