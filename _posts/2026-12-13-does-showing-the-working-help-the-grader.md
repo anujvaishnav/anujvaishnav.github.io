@@ -96,3 +96,4 @@ The practical version, for anyone wiring a judge into an agent loop:
 The teacher reads the working because, for a student, the working is where the error lives. For these agent runs, the judge that read the working graded no better than the judge that read the outputs alone. The errors were in the work itself, and the work is what a judge has to check.
 
 *Pilot run December 2026 on Terminal-Bench 2.0. Extension: published leaderboard trajectories, frozen 12 December 2026 before judging; judged by Muse on full, untrimmed outputs, 687 verdicts across the two conditions.*
+
